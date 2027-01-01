@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "mcpaint:canvas_recipe" },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "PSP",
+      "SWS",
+      "PSP"
+    ],
+    "key": {
+      "P": { "item": "minecraft:paper" },
+      "S": { "item": "minecraft:stick" },
+      "W": { "item": "minecraft:white_wool" }
+    },
+    "result": { "item": "mcpaint:canvas", "count": 2 }
+  }
+}

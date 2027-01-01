@@ -1,0 +1,15 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mcpaint:painting_mover",
+      "menu_category": { "category": "items" }
+    },
+    "components": {
+      "minecraft:icon": "mcpaint_mover",
+      "minecraft:display_name": { "value": "Painting Mover" },
+      "minecraft:max_stack_size": 1,
+      "minecraft:custom_components": ["mcpaint:use_mover"]
+    }
+  }
+}

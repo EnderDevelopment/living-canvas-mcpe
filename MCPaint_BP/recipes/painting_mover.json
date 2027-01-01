@@ -1,0 +1,16 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "mcpaint:mover_recipe" },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "I",
+      "S"
+    ],
+    "key": {
+      "I": { "item": "minecraft:iron_ingot" },
+      "S": { "item": "minecraft:stick" }
+    },
+    "result": { "item": "mcpaint:painting_mover", "count": 1 }
+  }
+}

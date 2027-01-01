@@ -1,0 +1,16 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "mcpaint:brush_recipe" },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "F",
+      "S"
+    ],
+    "key": {
+      "F": { "item": "minecraft:feather" },
+      "S": { "item": "minecraft:stick" }
+    },
+    "result": { "item": "mcpaint:paint_brush", "count": 1 }
+  }
+}
